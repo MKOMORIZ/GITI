@@ -2,7 +2,7 @@ node {
   stage ('Checkout') 
   {
     // Get the code from the Git repository
-    checkout scm
+    checkout scm 
   }
 
   stage('Git to ISPW Synchronization')

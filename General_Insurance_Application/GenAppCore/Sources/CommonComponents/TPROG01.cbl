@@ -5,7 +5,7 @@
 000500 DATE-COMPILED.                                                   
 000600                                                                  
 MAURO ********************************************************          
-MAURO *   GIT TEST FT02  *                                              
+MAURO *   GIT TEST FT02                                                 
 MAURO ********************************************************          
 000900* THIS PROGRAM IS A TRAINING PROGRAM                              
 001000*      WITH A LINK TO TSUBR01                                     
