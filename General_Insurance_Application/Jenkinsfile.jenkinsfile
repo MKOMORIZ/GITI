@@ -1,0 +1,19 @@
+node {
+  stage ('Checkout') 
+  {
+    // Get the code from the Git repository
+    checkout scm
+  }
+
+  stage('Git to ISPW Synchronization')
+  { 
+gitToIspwIntegration app: 'GITI', 
+branchMapping: '''*GITI* => DEV1, per-branch''', 
+connectionId:  '69a166f5-6ca8-4408-8db4-5a2943d43454', 
+credentialsId: '69a166f5-6ca8-4408-8db4-5a2943d43454', 
+gitCredentialsId: 'ad70bc1f-0ac6-4900-9ff2-203d1a9cf12c',
+gitRepoUrl: 'https://github.com/CPWRGIT/FBRCCV0.git', 
+runtimeConfig: 'ICCGA', 
+stream: 'GITDEMO1'
+  }
+}
